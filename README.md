@@ -57,14 +57,6 @@ flowchart TB
 - **Fenix 8.** A custom Monkey C watchface draws the Jester vinyl with `drawBitmap2` rotation. It is deployed on a Garmin Fenix 8 47mm AMOLED. The watch renders that Jester record on its own; it does not receive a live vinyl-color sync from the desktop.
 - **Agents.** Grok handles the heavier architecture and research. Local Ollama `nemotron-3.5-bolt:e4b` on the Razer Blade 16 handles routine desktop, widget, and music/EQ tasks.
 
-## Screenshots
-
-Connect IQ simulator captures of the Jester Vinyl watchface for the Fenix 8 47mm. Active face: battery at the top, the word-combination time in the center, date as `12\25` at the bottom. Always-on face: the same time, dimmed, on black.
-
-| Active | Always-on |
-| --- | --- |
-| ![Jester Vinyl watchface, active, on the Fenix 8 47mm simulator](docs/assets/fenix8-jester-vinyl-active.png) | ![Jester Vinyl watchface, always-on, on the Fenix 8 47mm simulator](docs/assets/fenix8-jester-vinyl-aod.png) |
-
 ## Roadmap
 
 Public MVP on **ogger.cab**:
