@@ -71,3 +71,7 @@ Public MVP on **ogger.cab**:
 - **Design / Brand Frame:** `nozs.me`
 - **Personal / Infra:** `og.gp`
 - **Contact:** `cab@og.gp`
+
+---
+
+*Disclaimer: Independent personal project. Not affiliated with, endorsed by, or officially connected to Marshall, Orange Amplification, Garmin, Discogs, or any other third-party hardware or service mentioned. All product names and trademarks belong to their respective owners.*
